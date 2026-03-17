@@ -1,0 +1,5 @@
+{
+  "editor.formatOnSave": true,
+  "php-cs-fixer.executablePath": "C:/wamp64/bin/php/php8.5.0/php-cs-fixer-v3.phar",
+  "php-cs-fixer.phpExecutablePath": "C:/wamp64/bin/php/php8.5.0/php.exe"
+}
